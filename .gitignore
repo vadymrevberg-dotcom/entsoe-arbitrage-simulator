@@ -1,0 +1,16 @@
+
+__pycache__/
+*.py[cod]
+
+
+venv/
+.env
+
+
+data/beta_testers.csv
+data/oferty_raport.csv
+*.pdf
+temp_chart.png
+
+
+!data/load_profiles.csv
