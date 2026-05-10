@@ -15,6 +15,7 @@ A dual-purpose Micro-SaaS platform.
 - **PDF Generation:** `reportlab` & `matplotlib` for dynamic chart rendering.
 
 ## Project Structure
+```text
 ├── app.py                  # Main Streamlit UI, SMTP dispatch, and AI integration
 ├── update_market_data.py   # Data Fetcher: ENTSO-E daily price updater
 ├── main.py                 # CLI Orchestrator for local simulation testing
